@@ -35,6 +35,7 @@ library (TypeScript, React, Turborepo, shadcn, etc.), which the studio monorepo 
 |-------|------|
 | shipshit-engine | Foundation — load first; the Game/GameContext/GameSystems architecture |
 | vibe-game-workflow | Methodology — idea → TinyPRD → build → test → ship |
+| gamespeak | Foundation — vague request → references → interview → confirmed brief (added 2026-12-18; engine-neutral, the exception to the Three.js canon) |
 | fps-arena | Genre — first-person DOOM-like horde/survivors shooter |
 | tower-defense-3d | Genre — 3D tower defense on the same engine |
 | isometric-3d | Genre — orthographic isometric games + A* |
