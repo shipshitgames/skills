@@ -23,6 +23,7 @@ Three.js spaghetti.
 ### Foundation
 - **[shipshit-engine](./skills/shipshit-engine)** — the core architecture every game follows. Load this first.
 - **[vibe-game-workflow](./skills/vibe-game-workflow)** — idea → TinyPRD → build feature-by-feature → test → ship.
+- **[gamespeak](./skills/gamespeak)** — vague request → reference frames → short interview → a confirmed brief a builder can't misread. Works with any engine.
 
 ### Genres
 - **[fps-arena](./skills/fps-arena)** — first-person, DOOM-like horde / survivors shooter.
